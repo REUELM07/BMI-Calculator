@@ -3,9 +3,9 @@ function calculateBMI() {
     let weight = Number(document.getElementById("weight").value);
     let height = Number(document.getElementById("height").value);
 
-    height = height / 100;
+    height1 = height / 100;
 
-    let bmi = weight / (height * height);
+    let bmi = weight / (height1 * height1);
 
     let category;
 
@@ -23,5 +23,5 @@ function calculateBMI() {
     }
     
     document.getElementById("result").textContent =
-    "Your BMI is: " + bmi.toFixed(2) + " - " + category;
+    "Your BMI is: " + bmi.toFixed(2) + " --> " + category;
 }
